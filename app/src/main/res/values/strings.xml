@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CineHome TV</string>
+    <string name="hint_default">OK — запуск • Удерживайте OK или Menu — действия</string>
+    <string name="subtitle_tv_app">Android TV • Удерживайте OK для меню</string>
+    <string name="subtitle_mobile_app">Обычное приложение • Удерживайте OK для меню</string>
+    <string name="section_favorites">Избранное</string>
+    <string name="section_all_apps">Все приложения</string>
+    <string name="cd_wifi">Wi-Fi</string>
+    <string name="cd_settings">Настройки</string>
+    <string name="menu_open">Открыть</string>
+    <string name="menu_add_fav">Добавить в избранное</string>
+    <string name="menu_remove_fav">Убрать из избранного</string>
+    <string name="menu_app_info">О приложении</string>
+    <string name="toast_added_fav">%1$s добавлено в избранное</string>
+    <string name="toast_removed_fav">%1$s убрано из избранного</string>
+    <string name="settings_title">Настройки лаунчера</string>
+    <string name="settings_hide_mobile">Скрыть обычные (не TV) приложения</string>
+    <string name="settings_show_mobile">Показывать обычные (не TV) приложения</string>
+    <string name="settings_columns">Колонок в сетке: %1$d</string>
+    <string name="settings_columns_title">Количество колонок</string>
+    <string name="settings_weather_city">Город погоды: %1$s</string>
+    <string name="settings_default_home">Выбрать лаунчер по умолчанию</string>
+    <string name="settings_wifi">Настройки Wi-Fi</string>
+    <string name="settings_system">Системные настройки</string>
+    <string name="weather_loading">Загрузка…</string>
+    <string name="weather_offline">Нет сети</string>
+    <string name="weather_offline_details">Нет данных о погоде (проверьте интернет)</string>
+    <string name="weather_refresh">Обновить сейчас</string>
+    <string name="weather_change_city">Выбрать другой город</string>
+    <string name="weather_select_city">Город для прогноза</string>
+    <string name="weather_custom_city">Ввести свой город…</string>
+    <string name="weather_city_hint">Например: Воронеж, Ташкент, Берлин</string>
+    <string name="weather_city_not_found">Не удалось найти город или нет интернета</string>
+    <string name="error_launch">Не удалось запустить приложение</string>
+    <string name="error_open_settings">Раздел настроек недоступен на этом устройстве</string>
+</resources>
